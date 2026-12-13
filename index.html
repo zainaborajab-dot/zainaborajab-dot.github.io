@@ -1,1 +1,180 @@
-<h1>Zain Portfolio</h1><p>Welcome to my portfolio</p> 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+        <title>معرض اعمال |زين رجب اسعد</title>
+        <style>
+            *{
+                box-sizing:border-box;
+                margin:0;
+                padding:0;
+            }
+            body{
+                font-family: Tahoma,Arial,sans-serif;
+                background-color: #0f172a;
+                color:#f8fafc;
+                line-height: 1.7;
+            }
+            .hero {
+  max-width: 850px;
+  margin: 80px auto;
+  padding: 40px 24px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #0ea5e9;
+  color: #ffffff;
+  font-size: 14px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #cbd5e1;
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #38bdf8;
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 10px;
+}
+.section {
+  max-width: 850px;
+  margin: 0 auto 60px;
+  padding: 0 24px;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 18px;
+  color: #ffffff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #38bdf8;
+}
+
+.card p {
+  font-size: 15px;
+  color: #cbd5e1;
+}
+.contact-box {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.contact-box p {
+  color: #cbd5e1;
+  margin-bottom: 16px;
+}
+
+.links a {
+  display: inline-block;
+  color: #38bdf8;
+  text-decoration: none;
+  margin-left: 18px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 14px;
+  padding: 24px 16px 40px;
+}
+        </style>
+    </head>
+    <body>
+
+        <header class="hero">
+            <span class="badge">طالب هندسة معلوماتية</span>
+            <h1>HELLO,انازين رجب اسعد</h1>
+            <P>أنا طالب هندسة معلوماتية في السنة الرابعة، أعمل على تطوير مواقع الويب والبرمجيات مع اهتمام خاص بأمن المعلومات والذكاء الاصطناعي، وأعرض هنا مشاريعي ومهاراتي التقنية.</P>
+            <a href="#projects" class="btn">استكشف اعمالي</a>
+        </header>
+        <section class="section" id="skills">
+    <h2>المهارات التقنية</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>البرمجة وتطوير الويب</h3>
+        <p>C++، Python، HTML، CSS، وبناء واجهات وأنظمة برمجية منظمة.</p>
+      </div>
+      <div class="card">
+        <h3>الأمن والشبكات</h3>
+        <p>أساسيات أمن المعلومات، الشبكات الحاسوبية، والتشفير والتحليل.</p>
+      </div>
+      <div class="card">
+        <h3>الذكاء والبيانات</h3>
+        <p>بنى المعطيات، الشبكات العصبونية، والمنطق الترجيحي.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <h2>أبرز المشاريع</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>محلل معجمي (Lexical Analyzer)</h3>
+        <p>مشروع برمجي بلغة C++ لتحليل الرموز والرموز المميزة (Tokens) ضمن مساق المترجمات.</p>
+      </div>
+      <div class="card">
+        <h3>نموذج Perceptron للبوابات المنطقية</h3>
+        <p>تطبيق شبكة عصبونية أحادية الطبقة بلغة Python لتصنيف البوابات المنطقية.</p>
+      </div>
+      <div class="card">
+        <h3>نظام إدارة طلاب بالقوائم المترابطة</h3>
+        <p>تطبيق بلغة C++ يعتمد على Linked Lists لإدارة بيانات الطلاب وتنظيمها.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="contact">
+    <h2>تواصل معي</h2>
+    <div class="contact-box">
+      <p>إذا حابب تتواصل معي بخصوص مشاريع برمجية أو فرص عمل وتدريب، أهلاً بك:</p>
+      <div class="links">
+        <a href="https://github.com/zainaborajab-dot" target="_blank">GitHub</a>
+        <a href="mailto:zainaborajab@gmail.com">البريد الإلكتروني</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 زين رجب أسعد — جميع الحقوق محفوظة
+  </footer>
+    </body>
+</html>
